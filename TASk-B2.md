@@ -2,8 +2,8 @@
 
                                                                   Table 1 client interaction
 
-|Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function?Write O/F/C|
-
-|---------------------------------------|------------|--------------------------------------------------------------|
+|Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function? Write O/F/C|
+|---------------------------------------|------------|---------------------------------------------------------------|
+|
 
 
