@@ -10,7 +10,7 @@
 |What is the budget for your game?|Upto Rs 3500/-|C|
 |Should the game be portable or immobile?| Portable|O|
 |Do you want the score and the winner to be displayed ?| Yes|F|
-|What is the overall size of the game? Maximum of 25*20*20 inches|C|
+|What is the overall size of the game?|Maximum of 25*20*20 inches|C|
 |Minimum requirements for the App used for controlling ?|Should at least run on mi note 5 pro.|C|
 |Should the launching unit/basket in the basketball court move?|Yes|F|
 |Should the game run on a multiplayer base?|Yes, it would be wonderful if children could play with their friends.|F|
