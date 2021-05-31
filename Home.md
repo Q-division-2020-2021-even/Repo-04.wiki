@@ -5,5 +5,5 @@
 
 
 The topic we have chosen is 'Game bots' and the game given to us 'BasketBall Arena'.
-Hope you have a good time.Thank you.
+Hope you have a good time. Thank you.
 
