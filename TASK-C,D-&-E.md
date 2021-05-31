@@ -1,4 +1,4 @@
-### - Aishwarya_____________________R.No- 1757
+### TASK C (Combine objectives for user 01 and user 02)
 | Sl.No  |        List of objectives         |   User Name    | Write( Common, Unique, Contradictory) |
 |--------|---------------------------------- |----------------|---------------------------------------|
 |1.| Arcade Game | Parent | Unique|
@@ -8,7 +8,7 @@
 |5.| Unbreakable,  It should have soft edges, smoothly designed.| Children |Unique|
 |6.| It should be detachable.| Children | Unique |
 
-
+###  TASK-D (Combine Constraints for user 01 and user 02)
 | Sl.No.  |   List of Constraints     |    User Name   |  Write( Common, Unique, Contradictory) |
 |---------|---------------------------|----------------|----------------------------------------|
 |1.| Around the size of a golf ball | Parent| unique|
@@ -17,7 +17,7 @@
 |4.| Size of Ball : 2 inch,  Weight: 50grams| Children| Unique|
 |5.| Distance between launcher and basket should be around 30-40 cm| Children |Unique |
 
-
+### TASK-E (Combine functions for user 01 and user 02)
 | Sl.No.  |   List of Functions       |    User Name   |  Write( Common, Unique, Contradictory) |
 |---------|---------------------------|----------------|----------------------------------------|
 |1.| It should not be addictive (inform us through mail or sms when played for more than 2 hrs) | Parent| Unique|
@@ -29,6 +29,8 @@
 |7.| Controllable | Children| Common with 5 & 6|
 |8.| Yes , I do  not want to waste money on buying a new ball again( if lost).|Parent | Unique|
 |9.| No Security as such needed.| Children| unique|
+
+
 
 
 
