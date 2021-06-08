@@ -13,7 +13,7 @@
 |---------|---------------------------|----------------|----------------------------------------|
 |1.| Around the size of a golf ball | Parent| unique|
 |2.| Upto Rs 3500/- | Parent | Unique |
-|3.| Maximum of 25*20*20 inches| Parent |Unique|
+|3.| Maximum of 25x20x20 inches| Parent |Unique|
 |4.| Size of Ball : 2 inch,  Weight: 50grams| Children| Unique|
 |5.| Distance between launcher and basket should be around 30-40 cm| Children |Unique |
 
