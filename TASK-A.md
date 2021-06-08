@@ -1,6 +1,6 @@
 # Task(A)-Formulation of Problem Definition
 
-### Who are the different users for this system? Identify two users for your musical Bot.
+### Who are the different users for this system? Identify two users for your GAMING BOT.
 
 |Sl no|User|
 |-----|----|
