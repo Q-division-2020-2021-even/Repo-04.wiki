@@ -17,8 +17,4 @@
 ||||5.Some basic mechanical components for assembling the BOT|5.Push Button|
 |||||6.5V Batteries|
 
-### Roll Number: 1704   Name: Prateek Renukswamy Bidnurmath
-|Sl.no| Link address |List the products features, what all it does | Mechanical components | Electronic components |
-|-----|--------------|---------------------------------------------|-----------------------|-----------------------|
-|01|https://www.youtube.com/watch?v=iauwawWsjks|Combat Bot. Combat bots are complex robots which are built with heavy armour used for fighting other combat bots in competitions like in the movie ‘Real Steel’.A combat bot can use various weapons which are attached to it to destroy its opponents.|wheels,chassis materials, Bearings,shafts and axles,screws and fasteners,armor material|weapon motor,speed controllers for each motor,radio control system (receiver and transmitter),batteries,wire|
-|02|https://www.skyfilabs.com › project-ideas › rc-helicopter|Rc helicopter is a model of an helicopter which is under control of the user using the controller. The rc helicopter has many features like it flies using its propeller and also moves vertically too. It is a replica of a helicopter but doesn't need an airplane license to fly :)|3-D Printer, CNC Machine, Polyform/Coly Form, Propeller|3.7 volt 600mah battery,Battery charger,Transmitter,Receiver,Micromotors,BLDC motor (1400kv )|
+
