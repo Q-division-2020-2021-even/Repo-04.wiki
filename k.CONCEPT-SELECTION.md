@@ -23,23 +23,23 @@
 ###  Task 3
 |Design No. | Objective | Score allocated | Justification for the score |
 |-----------|-----------|-----------------|-----------------------------|
-| 1 | safety | 10 | 
-|| Ease to use | 8 |
-|| Portability | 0 |
-|| Power consumption | 3 |
-|| Cost | -1 |
+| 1 | safety | 10 | No direct use of AC power supply|
+|| Ease to use | 8 |Android control, No hydraulics used and slope mechanism|
+|| Portability | 0 |Same as the reference|
+|| Power consumption | 3 |Less power consumptions as uses only LEDs for indication|
+|| Cost | -1 |High cost for app development|
 | 2 | safety | 0 | 
 || Ease to use | 0 |
 || Portability | 0 |
 || Power consumption | 0 |
 || Cost | 0 |
-| 3| safety | -5 | 
-|| Ease to use | 4 |
-|| Portability | -2 |
-|| Power consumption | 0 |
-|| Cost | -1 |
-|4 |safety | 5 | 
-|| Ease to use | 4|
-|| Portability | 2 |
-|| Power consumption | -3 |
-|| Cost | 1 |
+| 3| safety | -5 | Spring system and Wired charging |
+|| Ease to use | 4 | Spring motion is hard to control|
+|| Portability | -2 |The ball collection channel is complex|
+|| Power consumption | 0 |No  difference with the reference|
+|| Cost | -1 |Ball collection channel and touch screen increase the cost|
+|4 |safety | 5 | Mechanical launching can be misused |
+|| Ease to use | 4|Easy to use as it gives vocal indications and has push button|
+|| Portability | 2 |Portable as it has slope platform and does not have many parts on board |
+|| Power consumption | -3 |High power consumption due to vocal indication and PMDC motor|
+|| Cost | 1 |Comparatively low cost due to mechanical launching|
