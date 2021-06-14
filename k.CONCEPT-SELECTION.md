@@ -44,4 +44,4 @@
 || Power consumption | -3 |High power consumption due to vocal indication and PMDC motor|
 || Cost | 1 |Comparatively low cost due to mechanical launching|
 
-
+[DESIGNS](https://github.com/Q-division-2020-2021-even/Repo-04/blob/main/README.md)
