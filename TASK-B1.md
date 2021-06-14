@@ -12,7 +12,7 @@
 6.What should be the weight of the game bot?| Light weight as much as possible. |O|
 7.Do you want the game bot to be waterproof?| Yes it is better  if it is water proof, I may damage it soon if it is not .| O|
 8.How much distance do you require from the  basket to the player?| Minimum distance, so that I can target it well.| O|
-9.Do you want a remote controller to control the bot or through an android phone you want to play?| I prefer through android phone.| F|
+9.Do you want a remote controller to control the bot or through an android phone you want to play?| I prefer through android phone.| C|
 10.Do you need any security for the game bot as key or password?|No need |O|
 11.Do you want any music when the ball hits the basket?| Yes| C|
 
@@ -33,12 +33,13 @@
 |------|---------------------------------------|
 |B1.|It should be around  10000.|
 |B2.|Size: 2 inch,  Weight: 50grams|
+|B3.|I prefer through android phone.\
 
 ### Pick the answers for functions from the table 1 and add them here. 
 |Number| Functions (Pick answers marked with F)|
 |------|---------------------------------------|
 |F1.|Controllable |
-|F2.|I prefer through android phone.|
+
 
 
 
