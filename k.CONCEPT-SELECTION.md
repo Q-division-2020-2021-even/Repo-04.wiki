@@ -1,4 +1,4 @@
-![DESIGN](C:\Users\aakas\Desktop)### Assigning weights of objective
+### Assigning weights of objective
 | Objectives | Weights |
 |------------|---------|
 | Safety | 5 |
@@ -45,5 +45,4 @@
 || Cost | 1 |Comparatively low cost due to mechanical launching|
 
 
-DESIGNS
-[DESIGN ](C:\Users\aakas\Desktop)
+
