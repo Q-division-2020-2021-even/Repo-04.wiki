@@ -15,7 +15,7 @@
 9.Do you want a remote controller to control the bot or through an android phone you want to play?| I prefer through android phone.| C|
 10.Do you need any security for the game bot as key or password?|No need |O|
 11.Do you want any music when the ball hits the basket?| Yes| C|
-
+12.What should be the prefered size of the basket?|around 50 mm in diameter|C|
 
 ###  Pick the answers for Objectives from the table 1 and add them here. 
 |Number|Objectives (Pick answers marked with O)|
@@ -34,6 +34,7 @@
 |B1.|It should be around  3500/-.|
 |B2.|Size: 2 inch,  Weight: 50grams|
 |B3.|I prefer through android phone.|
+|B4.|around 50 mm in diameter|
 
 ### Pick the answers for functions from the table 1 and add them here. 
 |Number| Functions (Pick answers marked with F)|
