@@ -1,4 +1,4 @@
-![design](https://github.com/Q-division-2020-2021-even/Repo-04/issues/1#issue-920031304)### Assigning weights of objective
+### Assigning weights of objective
 | Objectives | Weights |
 |------------|---------|
 | Safety | 5 |
