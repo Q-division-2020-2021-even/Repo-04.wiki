@@ -1,4 +1,4 @@
-### Assigning weights of objective
+![DESIGN](C:\Users\aakas\Desktop)### Assigning weights of objective
 | Objectives | Weights |
 |------------|---------|
 | Safety | 5 |
