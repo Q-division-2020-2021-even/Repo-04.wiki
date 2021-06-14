@@ -43,3 +43,7 @@
 || Portability | 2 |Portable as it has slope platform and does not have many parts on board |
 || Power consumption | -3 |High power consumption due to vocal indication and PMDC motor|
 || Cost | 1 |Comparatively low cost due to mechanical launching|
+
+
+DESIGNS
+[DESIGN ](C:\Users\aakas\Desktop)
