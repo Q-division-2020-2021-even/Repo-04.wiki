@@ -33,7 +33,7 @@
 ### Activity 3: MORPHOLOGICAL CHART
 |Sl no.| Sub functions  |    Means 1	|    Means 2    |    Means 3   |   Means 4   |	  			
 |------|----------------|---------------|---------------|--------------|-------------|
-|1.| Sensing the ball |	IR sensors ![IR SENSOR](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fir-sensor-21495675055.html&psig=AOvVaw1Q7r61xMAn2ZvgnlSluvBB&ust=1623750347516000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIiz18frlvECFQAAAAAdAAAAABAE)[IR SENSOR](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fir-sensor-21495675055.html&psig=AOvVaw1Q7r61xMAn2ZvgnlSluvBB&ust=1623750347516000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIiz18frlvECFQAAAAAdAAAAABAE)|	Photoelectric sensors |	Position sensor |Inductive sensor|
+|1.| Sensing the ball |	IR sensors ![IR SENSORS](https://www.google.com/search?q=ir+sensor&safe=active&rlz=1C1ONGR_enIN957IN957&sxsrf=ALeKk02Gb9bEv4v481zf_vkt_GGK6CT0qA:1623663944630&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiCvp3F65bxAhWPzzgGHRuNAx4Q_AUoAnoECAEQBA&biw=1536&bih=722&dpr=1.25#imgrc=4coXZz7WDk3HNM)|	Photoelectric sensors |	Position sensor |Inductive sensor|
 |2.| Control the angle | Stepper motor|	BLDC Motor|	PMDC motor|	Hydraulic|
 |3.|Release the ball|	Push button|	Android app|	Switch| Touch screen|
 |4.|Display high score and present score| Andriod app|	 On Game board | LED strips|
