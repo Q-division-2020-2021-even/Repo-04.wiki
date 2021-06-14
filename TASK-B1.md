@@ -16,6 +16,8 @@
 10.Do you need any security for the game bot as key or password?|No need |O|
 11.Do you want any music when the ball hits the basket?| Yes| C|
 12.What should be the prefered size of the basket?|around 50 mm in diameter|C|
+13.
+14.
 
 ###  Pick the answers for Objectives from the table 1 and add them here. 
 |Number|Objectives (Pick answers marked with O)|
@@ -26,7 +28,7 @@
 |O4.|Light weight as much as possible.|
 |O5.|Yes it is better  if it is water proof, I may damage it soon if it is not.|
 |O6.|No Security as such needed.|
-|07.|Minimum distance, so that i can target it well.|
+|07.|Minimum distance, so that I can target it well.|
 
 ### Pick the answers for constraints from the table 1 and add them here. 
 |Number| Constraints (Pick answers marked with C)|
@@ -39,7 +41,7 @@
 ### Pick the answers for functions from the table 1 and add them here. 
 |Number| Functions (Pick answers marked with F)|
 |------|---------------------------------------|
-|F1.|Controllable |
+|F1.|Controllable|
 
 
 
