@@ -26,15 +26,13 @@
 |O4.|Light weight as much as possible.|
 |O5.|Yes it is better  if it is water proof, I may damage it soon if it is not.|
 |O6.|No Security as such needed.|
-
+|07.|Minimum distance, so that i can target it well.|
 
 ### Pick the answers for constraints from the table 1 and add them here. 
 |Number| Constraints (Pick answers marked with C)|
 |------|---------------------------------------|
 |B1.|It should be around  10000.|
-|B2.|Minimum distance, so that i can target it well.|
-|B3.|Size: 2 inch,  Weight: 50grams|
-
+|B2.|Size: 2 inch,  Weight: 50grams|
 
 ### Pick the answers for functions from the table 1 and add them here. 
 |Number| Functions (Pick answers marked with F)|
