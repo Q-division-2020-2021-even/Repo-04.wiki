@@ -1,9 +1,9 @@
 ###  Activity 1: IDENTIFY FUCTIONS
 |Sl.N0|	  Functions from User Perspective|    Functions from Designer perspective	|
 |-----|----------------------------------|----------------------------------------------|
-|1|The game should run on Casual base.| Sensing the ball.|
-|2|Score should be displayed.| Power Indication.|
-|3|A mail should be sent to parents.| Display instructions.|
+|1|Score should be displayed.|A mail should be sent to parents.|
+|2|| Power Indication.|
+|3||Display instructions.|
 |4||Informing parents.|
 |5||Launching ball.|
 |6||Display High score.|
@@ -16,6 +16,7 @@
 |13||Control the angle.|	
 |14||Release the ball.|	
 |15||Provision to mute game.|
+
 
 
 ### ACTIVITY 02: FUNCTION TREE
