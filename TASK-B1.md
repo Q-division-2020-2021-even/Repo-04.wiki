@@ -16,8 +16,8 @@
 10.Do you need any security for the game bot as key or password?|No need |O|
 11.Do you want any music when the ball hits the basket?| Yes| C|
 12.What should be the prefered size of the basket?|around 50 mm in diameter|C|
-13.
-14.
+13.What kind of battery would you prefer the game to be run on?|A chargable battery with decent backup|F|
+14.What kind of target do you prefer?|Basket|F|
 
 ###  Pick the answers for Objectives from the table 1 and add them here. 
 |Number|Objectives (Pick answers marked with O)|
@@ -42,7 +42,8 @@
 |Number| Functions (Pick answers marked with F)|
 |------|---------------------------------------|
 |F1.|Controllable|
-
+|F2.|A chargable battery with decent backup|
+|F3.|Basket|F|
 
 
 
