@@ -33,7 +33,7 @@
 |------|---------------------------------------|
 |B1.|It should be around  10000.|
 |B2.|Size: 2 inch,  Weight: 50grams|
-|B3.|I prefer through android phone.\
+|B3.|I prefer through android phone.|
 
 ### Pick the answers for functions from the table 1 and add them here. 
 |Number| Functions (Pick answers marked with F)|
