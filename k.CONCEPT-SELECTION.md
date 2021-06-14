@@ -1,4 +1,4 @@
-![](https://github.com/Q-division-2020-2021-even/Repo-04/blob/main/README.md)### Assigning weights of objective
+### Assigning weights of objective
 | Objectives | Weights |
 |------------|---------|
 | Safety | 5 |
@@ -45,5 +45,3 @@
 || Cost | 1 |Comparatively low cost due to mechanical launching|
 
 
-https://github.com/Q-division-2020-2021-even/Repo-04/issues/1
-https://github.com/Q-division-2020-2021-even/Repo-04/blob/main/README.md
