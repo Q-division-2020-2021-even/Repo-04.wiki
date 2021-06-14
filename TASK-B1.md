@@ -4,7 +4,7 @@
 
 |Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function? Write O/F/C|
 |---------------------------------------|------------|---------------------------------------------------------------|
-1.How much should the machine cost?|It should be around  10000.|C|
+1.How much should the machine cost?|It should be around 3500/-.|C|
 2.Would you like to prefer the bot by its height?|I prefer the small height. |O|
 3.What features would you prefer in the game bot?|Controllable  | F|
 4.How should the bot be formed, detachable?| It should be detachable.| O|
@@ -31,7 +31,7 @@
 ### Pick the answers for constraints from the table 1 and add them here. 
 |Number| Constraints (Pick answers marked with C)|
 |------|---------------------------------------|
-|B1.|It should be around  10000.|
+|B1.|It should be around  3500/-.|
 |B2.|Size: 2 inch,  Weight: 50grams|
 |B3.|I prefer through android phone.|
 
