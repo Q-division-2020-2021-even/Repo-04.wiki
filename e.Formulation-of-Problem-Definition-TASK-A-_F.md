@@ -1,14 +1,16 @@
 
-## Task(A) - Who are the different users for this system? Identify two users for your GAMING BOT.
+# Task(A) 
+## Who are the different users for this system? Identify two users for your GAMING BOT.
 
 |Sl no|User|
 |-----|----|
 |User 1|Children(13-18yrs)|
 |User 2|Parents/Guardians|
 
-## Task(B.1) Frame questions and get answers for user 01______Children(13-18)____________
+# Task(B.1) 
+## Frame questions and get answers for user 01______Children(13-18)____________
 
-                                                                  Table 1 client interaction
+                                                               
 
 |Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function? Write O/F/C|
 |---------------------------------------|------------|---------------------------------------------------------------|
@@ -53,7 +55,8 @@
 |F2.|A chargable battery with decent backup|
 |F3.|Basket|F|
 
-## Task(B.2)Frame questions and get answers for user 02_____Parents,Guardian_______
+# Task(B.2)
+## Frame questions and get answers for user 02_____Parents,Guardian_____
 
 |Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function? Write O/F/C|
 |---------------------------------------|------------|---------------------------------------------------------------|
@@ -73,7 +76,7 @@
 |Should the game be  competitive or casual?|Casual|O|
 
 
-## Pick the answers for Objectives from the table 1 and add them here. 
+### Pick the answers for Objectives from the table 1 and add them here. 
 
 |Number|Objectives (Pick answers marked with O)|
 |------|---------------------------------------|
@@ -83,7 +86,7 @@
 |4|Should at least run on mi note 5 pro|
 
 
-## Pick the answers for constraints from the table 1 and add them here.
+### Pick the answers for constraints from the table 1 and add them here.
 
 |Number|Constraints (Pick answers marked with C)|
 |------|----------------------------------------|
@@ -92,7 +95,7 @@
 |3|Maximum of 25*20*20 inches|
 
 
-## Pick the answers for functions from the table 1 and add them here.
+### Pick the answers for functions from the table 1 and add them here.
 
 |Number|Functions (Pick answers marked with F)|
 |------|--------------------------------------|
@@ -105,7 +108,8 @@
 |7| Yes, The game should be password protected.|
 
 
-### TASK C (Combine objectives for user 01 and user 02)
+# Task(c) 
+## Combine objectives for user 01 and user 02
 | Sl.No  |        List of objectives         |   User Name    | Write( Common, Unique, Contradictory) |
 |--------|---------------------------------- |----------------|---------------------------------------|
 |1.| Arcade Game | Parent | Unique|
@@ -115,7 +119,8 @@
 |5.| Unbreakable,  It should have soft edges, smoothly designed.| Children |Unique|
 |6.| It should be detachable.| Children | Unique |
 
-###  TASK-D (Combine Constraints for user 01 and user 02)
+# Task(D) 
+## Combine Constraints for user 01 and user 02
 | Sl.No.  |   List of Constraints     |    User Name   |  Write( Common, Unique, Contradictory) |
 |---------|---------------------------|----------------|----------------------------------------|
 |1.| Around the size of a golf ball | Parent| unique|
@@ -124,7 +129,8 @@
 |4.| Size of Ball : 2 inch,  Weight: 50grams| Children| Unique|
 |5.| Distance between launcher and basket should be around 30-40 cm| Children |Unique |
 
-### TASK-E (Combine functions for user 01 and user 02)
+#  Task(E)
+## Combine functions for user 01 and user 02
 | Sl.No.  |   List of Functions       |    User Name   |  Write( Common, Unique, Contradictory) |
 |---------|---------------------------|----------------|----------------------------------------|
 |1.| It should not be addictive (inform us through mail or sms when played for more than 2 hrs) | Parent| Unique|
@@ -135,6 +141,15 @@
 |6.| I prefer through android phone.| Children| Common with 5|
 |7.| Controllable | Children| Common with 5 & 6|
 |8.| Yes , I do  not want to waste money on buying a new ball again( if lost).|Parent | Unique|
+
+#  Task(F)
+## Problem statement
+Construct Basketball launching game bot with arcade game theme which is lightweight, Portable, Detachable. The game should be unbreakable and waterproof.
+Some of the constraints for building the Machine are it should not exceed the size of 25x20x20 inches. The minimum size and weight of the ball is 2 inches and 50gms respectively. The Budget to build the game bot should be less than 3500/-. The distance between the basket and the launcher should be around 25cms.
+The game bot does not require any password protection but should be taken care that the game is not addictive and a message/mail is sent to parents if used more than 2 hours a day. The game should be wireless android controlled and the basket/launcher should move when the player reaches subsequent levels. The game can be covered with a cage so that the ball is not lost and the game is kept safe. The game should be able to display the highest score winner and the level of the present player.
+
+
+It is miniuature replica of a common basketball arcade game played frequently in malls. There is a hoop at one end and a catapult at the other end. The main objective of the player is to make sure to throw the ball in such a way that it lands in the basket in as few tries as possible. This is controlled using an andriod app specifically desgined for this purpose.
 
 
 
