@@ -60,8 +60,8 @@
 
 |Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function? Write O/F/C|
 |---------------------------------------|------------|---------------------------------------------------------------|
-|What should be the size of basketball?|Around the size of a golf ball|C|
-|What is the theme for the game bot?|Arcade games|O|
+|What should be the size of basketball?|Around the size of a golf ball |C|
+|What is the theme for the game bot?|Arcade or Table game(casino) |O|
 |What are the safety measures you want us to keep in mind?|It should not be addictive (inform us through mail or sms when played for more than 2 hrs)|F|
 |What is the budget for your game?|Upto Rs 3500/-|C|
 |Should the game be portable or immobile?| Portable|O|
@@ -73,14 +73,14 @@
 |Connection of mobile with both should be wired/wireless?|I would prefer it to be wireless as it would be less complicated to set up and dismember.|F|
 |Do you want to avoid the ball going out of the court?|Yes , I do  not want to waste money on buying a new ball again( if lost).|F|
 |Do you want the game to be password protected?|Yes|F|
-|Should the game be  competitive or casual?|Casual|O|
+|Should the game be  competitive or casual?|Casual |O|
 
 
 ### Pick the answers for Objectives from the table 1 and add them here. 
 
 |Number|Objectives (Pick answers marked with O)|
 |------|---------------------------------------|
-|1|Arcade games|
+|1|Arcade or Table(casino) games|
 |2|Portable|
 |3|Casual|
 |4|Should atleast run on mobile with 4gb RAM|
@@ -112,7 +112,7 @@
 ## Combine objectives for user 01 and user 02
 | Sl.No  |        List of objectives         |   User Name    | Write( Common, Unique, Contradictory) |
 |--------|---------------------------------- |----------------|---------------------------------------|
-|1.| Arcade Game | Parent | Unique|
+|1.| Arcade or Table game(casino) | Parent | Unique|
 |2.| Portable | Parent | Unique |
 |3.|Yes it is better  if it is waterproof, I may damage it soon if it is not .| Children | Unique |
 |4.| Light weight as much as possible.| Children | Unique |
@@ -144,7 +144,7 @@
 
 #  Task(F)
 ## Problem statement
-Construct Basketball launching game bot with arcade game theme which is lightweight, Portable, Detachable. The game should be unbreakable and waterproof.
+Construct Basketball launching game bot with arcade or Table game(casino) theme which is lightweight, Portable, Detachable. The game should be unbreakable and waterproof.
 Some of the constraints for building the Machine are it should not exceed the size of 25x20x20 inches. The minimum size and weight of the ball is 2 inches and 50gms respectively. The Budget to build the game bot should be less than 3500/-. The distance between the basket and the launcher should be around 25cms.
 The game bot does not require any password protection but should be taken care that the game is not addictive and a message/mail is sent to parents if used more than 2 hours a day. The game should be wireless android controlled and the basket/launcher should move when the player reaches subsequent levels. The game can be covered with a cage so that the ball is not lost and the game is kept safe. The game should be able to display the highest score winner and the level of the present player.
 
