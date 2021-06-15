@@ -66,7 +66,7 @@
 |What is the budget for your game?|Upto Rs 3500/-|C|
 |Should the game be portable or immobile?| Portable|O|
 |Do you want the score and the winner to be displayed ?| Yes|F|
-|What is the overall size of the game?|Maximum of 25*20*20 inches|C|
+|What is the overall size of the game?|Maximum of 2.083 x 1.66 x 1.66 feet|C|
 |Minimum requirements for the App used for controlling ?|Should at least run on mi note 5 pro.|C|
 |Should the launching unit/basket in the basketball court move?|Yes|F|
 |Should the game run on a multiplayer base?|Yes, it would be wonderful if children could play with their friends.|F|
@@ -92,7 +92,7 @@
 |------|----------------------------------------|
 |1|Around the size of a golf ball\
 |2|Upto Rs 3500/-|
-|3|Maximum of 25*20*20 inches|
+|3|Maximum of 2.083 x 1.66 x 1.66 feet|
 
 
 ### Pick the answers for functions from the table 1 and add them here.
@@ -125,7 +125,7 @@
 |---------|---------------------------|----------------|----------------------------------------|
 |1.| Around the size of a golf ball | Parent| unique|
 |2.| Upto Rs 3500/- | Parent | Unique |
-|3.| Maximum of 25x20x20 inches| Parent |Unique|
+|3.| Maximum of 2.083 x 1.66 x 1.66 feet| Parent |Unique|
 |4.| Size of Ball : 2 inch,  Weight: 50grams| Children| Unique|
 |5.| Distance between launcher and basket should be around 30-40 cm| Children |Unique |
 
