@@ -67,7 +67,7 @@
 |Should the game be portable or immobile?| Portable|O|
 |Do you want the score and the winner to be displayed ?| Yes|F|
 |What is the overall size of the game?|Maximum of 2.083 x 1.66 x 1.66 feet|C|
-|Minimum requirements for the App used for controlling ?|Should at least run on mi note 5 pro.|C|
+|Minimum requirements for the App used for controlling ?|Should atleast run on mobile with 4gb RAM.|C|
 |Should the launching unit/basket in the basketball court move?|Yes|F|
 |Should the game run on a multiplayer base?|Yes, it would be wonderful if children could play with their friends.|F|
 |Connection of mobile with both should be wired/wireless?|I would prefer it to be wireless as it would be less complicated to set up and dismember.|F|
@@ -83,7 +83,7 @@
 |1|Arcade games|
 |2|Portable|
 |3|Casual|
-|4|Should at least run on mi note 5 pro|
+|4|Should atleast run on mobile with 4gb RAM|
 
 
 ### Pick the answers for constraints from the table 1 and add them here.
@@ -124,7 +124,7 @@
 | Sl.No.  |   List of Constraints     |    User Name   |  Write( Common, Unique, Contradictory) |
 |---------|---------------------------|----------------|----------------------------------------|
 |1.| Around the size of a golf ball | Parent| unique|
-|2.| Upto Rs 3500/- | Parent | Unique |
+|2.| Upto Rs 3500/- |common|
 |3.| Maximum of 2.083 x 1.66 x 1.66 feet| Parent |Unique|
 |4.| Size of Ball : 2 inch,  Weight: 50grams| Children| Unique|
 |5.| Distance between launcher and basket should be around 30-40 cm| Children |Unique |
