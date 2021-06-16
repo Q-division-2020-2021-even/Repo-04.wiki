@@ -2,7 +2,7 @@
 |Sl.N0|	  Functions from User Perspective|    Functions from Designer perspective	|
 |-----|----------------------------------|----------------------------------------------|
 |1|Score should be displayed.|A mail should be sent to parents.|
-|2|| Power Indication.|
+|2|Play The game| Power Indication.|
 |3||Display instructions.|
 |4||Informing parents.|
 |5||Launching ball.|
@@ -21,13 +21,13 @@
 
 ### ACTIVITY 02: FUNCTION TREE
   ## Basket ball Arena	
-|Ball movement |DISPLAY |Launcher movement |Others |
+|Ball movement |DISPLAY |Launcher movement |Indication |
 |--------------|--------|------------------|-------|
 |Sensing the ball| Display instructions| Launching ball| Provision to mute game.|
 |Type of ball| Display High score| Launcher movement| Power Supply|
-|Ball collection| Display Time|| Informing Parents|
+|Ball collection| Display Time|Control the angle| Informing Parents|
 |Release the ball||| Power Indication|
-|sense when ball hits basket||Control the angle| |	
+|sense when ball hits basket||| |	
 
 
 ### Activity 3: MORPHOLOGICAL CHART
