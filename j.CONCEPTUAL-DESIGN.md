@@ -3,7 +3,7 @@
 |-----|----------------------------------|----------------------------------------------|
 |1|Score should be displayed.|A mail should be sent to parents.|
 |2|Play The game| Power Indication.|
-|3||Display instructions.|
+|3|Sound affects are needed |Display instructions.|
 |4||Informing parents.|
 |5||Launching ball.|
 |6||Display High score.|
