@@ -38,8 +38,7 @@
 |O3.|Unbreakable,  It should have soft edges, smoothly designed.|
 |O4.|Light weight as much as possible.|
 |O5.|Yes it is better  if it is water proof, I may damage it soon if it is not.|
-|O6.|No Security as such needed.|
-|07.|Minimum distance, so that I can target it well.|
+|06.|Minimum distance, so that I can target it well.|
 
 ### Pick the answers for constraints from the table 1 and add them here. 
 |Number| Constraints (Pick answers marked with C)|
