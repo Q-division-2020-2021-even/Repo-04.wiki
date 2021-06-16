@@ -2,7 +2,7 @@
 |Sl.N0|	  Functions from User Perspective|    Functions from Designer perspective	|
 |-----|----------------------------------|----------------------------------------------|
 |1|Score should be displayed.|A mail should be sent to parents.|
-|2|Play The game| Power Indication.|
+|2|Play The game| Power ON/OFF.|
 |3|Sound affects are needed |Display instructions.|
 |4||Informing parents.|
 |5||Launching ball.|
