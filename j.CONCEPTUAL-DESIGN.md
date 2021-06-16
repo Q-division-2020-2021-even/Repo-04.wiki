@@ -27,7 +27,8 @@
 |Type of ball| Display High score| Launcher movement| Power Supply|
 |Ball collection| Display Time|Control the angle| Informing Parents|
 |Release the ball||| Power Indication|
-|sense when ball hits basket||| |	
+|sense when ball hits basket||| |
+![](https://mail.google.com/mail/u/0?ui=2&ik=7822befae1&attid=0.1&permmsgid=msg-a:r-6784211022870016203&th=17a14d86d0075d57&view=fimg&sz=s0-l75-ft&attbid=ANGjdJ8WDpRDOaPZjRHjr4jdrLncfKCQ-_T7lVhCuq18Yy5IsGVvQuz4pIgvS6ifpXdYj5oXBBlhmRcjk-aTS6qoRLrdSYHQmW4hbn4g9l6i8394xQNpeWsWQM1e5Vk&disp=emb&realattid=ii_kpzgsk0k0)	
 
 
 ### Activity 3: MORPHOLOGICAL CHART
