@@ -28,6 +28,7 @@
 12.What should be the prefered size of the basket?|around 50 mm in diameter|C|
 13.What kind of battery would you prefer the game to be run on?|A chargable battery with decent backup|F|
 14.What kind of target do you prefer?|Basket|F|
+15.What kind of game do you want?|BasketBall||F|
 
 ###  Pick the answers for Objectives from the table 1 and add them here. 
 |Number|Objectives (Pick answers marked with O)|
@@ -53,7 +54,8 @@
 |------|---------------------------------------|
 |F1.|Controllable|
 |F2.|A chargable battery with decent backup|
-|F3.|Basket|F|
+|F3.|Basket
+|F3|Basketball
 
 # Task(B.2)
 ## Frame questions and get answers for user 02_____Parents,Guardian_____
@@ -83,7 +85,7 @@
 |1|Arcade or Table(casino) games|
 |2|Portable|
 |3|Casual|
-|4|Should atleast run on mobile with 4gb RAM|
+
 
 
 ### Pick the answers for constraints from the table 1 and add them here.
@@ -93,6 +95,7 @@
 |1|Around the size of a golf ball\
 |2|Upto Rs 3500/-|
 |3|Maximum of 2.083 x 1.66 x 1.66 feet|
+|4|Should run on atleast 4GB RAM|
 
 
 ### Pick the answers for functions from the table 1 and add them here.
@@ -141,15 +144,16 @@
 |6.| I prefer through android phone.| Children| Common with 5|
 |7.| Controllable | Children| Common with 5 & 6|
 |8.| Yes , I do  not want to waste money on buying a new ball again( if lost).|Parent | Unique|
+|9.|Basketball Game
 
 #  Task(F)
 ## Problem statement
 Construct Basketball launching game bot with arcade or Table game(casino) theme which is lightweight, Portable, Detachable. The game should be unbreakable and waterproof.
 Some of the constraints for building the Machine are it should not exceed the size of 2.083 x 1.66 x 1.66 feet. The minimum size and weight of the ball is 2 inches and 50gms respectively. The Budget to build the game bot should be less than 3500/-. The distance between the basket and the launcher should be around 25cms.
-The game bot does not require any password protection but should be taken care that the game is not addictive and a message/mail is sent to parents if used more than 2 hours a day. The game should be wireless android controlled and the basket/launcher should move when the player reaches subsequent levels. The game can be covered with a cage so that the ball is not lost and the game is kept safe. The game should be able to display the highest score winner and the level of the present player.
+It should be taken care that the game is not addictive and a message/mail is sent to parents if used more than 2 hours a day. The game should be wireless controlled and the basket/launcher should move when the player reaches subsequent levels. It should be taken care that the ball is not lost. The game should be able to display the highest score winner and the level of the present player.
 
 
-It is miniuature replica of a common basketball arcade game played frequently in malls. There is a hoop at one end and a catapult at the other end. The main objective of the player is to make sure to throw the ball in such a way that it lands in the basket in as few tries as possible. This is controlled using an andriod app specifically desgined for this purpose.
+It is miniature replica of a common basketball arcade game played frequently in malls. There is a hoop at one end and a catapult at the other end. The main objective of the player is to make sure to throw the ball in such a way that it lands in the basket in as few tries as possible. This is controlled game specifically desgined for this purpose.
 
 
 
