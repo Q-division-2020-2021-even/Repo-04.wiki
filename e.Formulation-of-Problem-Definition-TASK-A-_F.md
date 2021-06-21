@@ -152,7 +152,6 @@ Some of the constraints for building the Machine are it should not exceed the si
 It should be taken care that the game is not addictive and a message/mail is sent to parents if used more than 2 hours a day. The game should be wireless controlled and the basket/launcher should move when the player reaches subsequent levels. It should be taken care that the ball is not lost. The game should be able to display the highest score winner and the level of the present player.
 
 
-It is miniature replica of a common basketball arcade game played frequently in malls. There is a hoop at one end and a catapult at the other end. The main objective of the player is to make sure to throw the ball in such a way that it lands in the basket in as few tries as possible. This is controlled game specifically desgined for this purpose.
 
 
 
