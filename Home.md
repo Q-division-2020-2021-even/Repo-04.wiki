@@ -12,8 +12,6 @@ The scores are noted down and the Highscore is decided.
 |PRATEEK|01FE20BCS313|1704|
 |SABHYA|01FE20BEI051|1763|
 
-# DESIGN 1
-![](![121861413-6bb68e00-cd17-11eb-881d-b3b37a6cad72](https://user-images.githubusercontent.com/83573545/122742726-e0537480-d2a3-11eb-8f4b-4d76bb124bf0.jpeg))
 
 
 
