@@ -57,3 +57,33 @@
 
 ## DESIGN 4
 ![121852143-ab2bad00-cd0c-11eb-83de-82f4e2b1bc52](https://user-images.githubusercontent.com/83573545/122745354-899b6a00-d2a6-11eb-9d8b-f4b19741deb0.jpeg)
+
+
+### Interaction Details 
+|Subsystem 1 | Subsystem 2| Subsystem 3 | Subsystem 4 |
+|------------|------------|-------------|-------------|
+|Spatial Interaction | NO | YES |NO|
+|Data |NO |YES | NO |
+|Material | NO | YES | NO |
+
+
+|Subsystem 1 | Subsystem 2| Subsystem 3 | Subsystem 4 |
+|------------|------------|-------------|-------------|
+|Spatial Interaction | NO |NO | NO|
+|Data | NO |NO | NO|
+|Material | NO | NO | NO |
+
+
+|Subsystem 1 | Subsystem 2| Subsystem 3 | Subsystem 4 |
+|------------|------------|-------------|-------------|
+| Spatial Interaction | YES | NO | NO  |
+|Data | YES | NO | NO |
+| Material | YES | NO | NO |
+
+|Subsystem 1 | Subsystem 2| Subsystem 3 | Subsystem 4 |
+|------------|------------|-------------|-------------|
+| Spatial Interaction | NO | NO | NO |
+|Data | NO | NO | NO | 
+| Material | NO | NO | NO |
+
+
