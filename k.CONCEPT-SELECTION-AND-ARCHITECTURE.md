@@ -44,4 +44,4 @@
 ||Light weight | -1  | There no much use of android and many components are used|
 || Detachable | -3 |As there are more parts in board it is hard to detach |
 
-![](![121861413-6bb68e00-cd17-11eb-881d-b3b37a6cad72](https://user-images.githubusercontent.com/83573545/122743649-cc5c4280-d2a4-11eb-9e8a-b407d0ad5163.jpeg))
+![121861413-6bb68e00-cd17-11eb-881d-b3b37a6cad72](https://user-images.githubusercontent.com/83573545/122743649-cc5c4280-d2a4-11eb-9e8a-b407d0ad5163.jpeg)
