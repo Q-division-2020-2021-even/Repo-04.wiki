@@ -62,28 +62,28 @@
 ### Interaction Details 
 |Ball Movement | Display | Launcher Movement | Indication |
 |------------|------------|-------------|-------------|
-|Spatial Interaction | NO | YES |NO|
-|Data |NO |YES | NO |
+|Spatial Interaction | NO | YES |YES |
+|Data |YES |YES | YES |
 |Material | NO | YES | NO |
 
 
 |Ball Movement |  Display |  Launcher Movement  | Indication |
 |------------|------------|-------------|-------------|
 |Spatial Interaction | NO |NO | NO|
-|Data | NO |NO | NO|
+|Data | NO |NO |YES|
 |Material | NO | NO | NO |
 
 
 |Ball Movement | Display | Launcher Movement  | Indication|
 |------------|------------|-------------|-------------|
 | Spatial Interaction | YES | NO | NO  |
-|Data | YES | NO | NO |
+|Data | YES |YES| YES|
 | Material | YES | NO | NO |
 
 |Ball Movement |  Display | Launcher Movement  | Indication |
 |------------|------------|-------------|-------------|
 | Spatial Interaction | NO | NO | NO |
-|Data | NO | NO | NO | 
+|Data | NO | NO |YES| 
 | Material | NO | NO | NO |
 
 
