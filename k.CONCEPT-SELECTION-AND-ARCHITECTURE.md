@@ -43,5 +43,17 @@
 || Portability | 2  |Portable as it has slope platform and does not have many parts on board |
 ||Light weight | -1  | There no much use of android and many components are used|
 || Detachable | -3 |As there are more parts in board it is hard to detach |
-
+ 
+## DESIGN 1
 ![121861413-6bb68e00-cd17-11eb-881d-b3b37a6cad72](https://user-images.githubusercontent.com/83573545/122743649-cc5c4280-d2a4-11eb-9e8a-b407d0ad5163.jpeg)
+![121861408-6a856100-cd17-11eb-8550-ea1db295dea3](https://user-images.githubusercontent.com/83573545/122745112-4b05af80-d2a6-11eb-939a-b1e52afa3b8a.jpeg)
+
+## DESIGN 2
+![121847623-7caad380-cd06-11eb-89ea-35084673d135](https://user-images.githubusercontent.com/83573545/122745243-6cff3200-d2a6-11eb-91d6-753ef88ce18b.jpeg)
+![121852130-a6ff8f80-cd0c-11eb-8bfd-4dd8aca8b6f4](https://user-images.githubusercontent.com/83573545/122745269-74264000-d2a6-11eb-9593-1a15adc164ea.jpeg)
+
+## DESIGN 3
+![121852137-a961e980-cd0c-11eb-9e7f-1e04c313540f](https://user-images.githubusercontent.com/83573545/122745314-7f796b80-d2a6-11eb-9ed4-f218600538f7.jpeg)
+
+## DESIGN 4
+![121852143-ab2bad00-cd0c-11eb-83de-82f4e2b1bc52](https://user-images.githubusercontent.com/83573545/122745354-899b6a00-d2a6-11eb-9d8b-f4b19741deb0.jpeg)
