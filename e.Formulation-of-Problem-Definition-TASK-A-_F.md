@@ -27,8 +27,8 @@
 11.Do you want any music when the ball hits the basket?| Yes| C|
 12.What should be the prefered size of the basket?|around 50 mm in diameter|C|
 13.What kind of battery would you prefer the game to be run on?|A chargable battery with decent backup|F|
-14.What kind of target do you prefer?|Basket|F|
-15.What kind of game do you want?|BasketBall||F|
+14.What kind of target do you prefer?|Basket Net|F|
+15.What kind of game do you want?| playing BasketBall||F|
 
 ###  Pick the answers for Objectives from the table 1 and add them here. 
 |Number|Objectives (Pick answers marked with O)|
@@ -53,8 +53,8 @@
 |------|---------------------------------------|
 |F1.|Controllable|
 |F2.|A chargable battery with decent backup|
-|F3.|Basket
-|F3|Basketball
+|F3.|Basket Net|
+|F3|Basketball Playing|
 
 # Task(B.2)
 ## Frame questions and get answers for user 02_____Parents,Guardian_____
@@ -143,7 +143,8 @@
 |6.| I prefer through android phone.| Children| Common with 5|
 |7.| Controllable | Children| Common with 5 & 6|
 |8.| Yes , I do  not want to waste money on buying a new ball again( if lost).|Parent | Unique|
-|9.|Basketball Game
+|9.|Basketball Game| Children |Unique|
+|10.|Basket Net | Children | Unique|
 
 #  Task(F)
 ## Problem statement
