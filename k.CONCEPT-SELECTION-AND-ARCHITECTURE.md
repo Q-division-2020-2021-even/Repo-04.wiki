@@ -60,27 +60,27 @@
 
 
 ### Interaction Details 
-|Subsystem 1 | Subsystem 2| Subsystem 3 | Subsystem 4 |
+|Ball Movement | Display | Launcher Movement | Indication |
 |------------|------------|-------------|-------------|
 |Spatial Interaction | NO | YES |NO|
 |Data |NO |YES | NO |
 |Material | NO | YES | NO |
 
 
-|Subsystem 1 | Subsystem 2| Subsystem 3 | Subsystem 4 |
+|Ball Movement |  Display |  Launcher Movement  | Indication |
 |------------|------------|-------------|-------------|
 |Spatial Interaction | NO |NO | NO|
 |Data | NO |NO | NO|
 |Material | NO | NO | NO |
 
 
-|Subsystem 1 | Subsystem 2| Subsystem 3 | Subsystem 4 |
+|Ball Movement | Display | Launcher Movement  | Indication|
 |------------|------------|-------------|-------------|
 | Spatial Interaction | YES | NO | NO  |
 |Data | YES | NO | NO |
 | Material | YES | NO | NO |
 
-|Subsystem 1 | Subsystem 2| Subsystem 3 | Subsystem 4 |
+|Ball Movement |  Display | Launcher Movement  | Indication |
 |------------|------------|-------------|-------------|
 | Spatial Interaction | NO | NO | NO |
 |Data | NO | NO | NO | 
