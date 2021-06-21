@@ -71,4 +71,5 @@
 |13.|Launching ball|  Spring |	Hydraulic|	Motor | Mechanical| Yes|
 |14.|Type of ball |	Ping pong ball| Rubber ball| Plastic ball| Ping pong ball| No|
 |15.|Ball Collection |	Slope|	Slope| Ball collection Channel| Slope| No|
+![](![121861413-6bb68e00-cd17-11eb-881d-b3b37a6cad72](https://user-images.githubusercontent.com/83573545/122743649-cc5c4280-d2a4-11eb-9e8a-b407d0ad5163.jpeg))
 
