@@ -44,4 +44,3 @@
 ||Light weight | -1  | There no much use of android and many components are used|
 || Detachable | -3 |As there are more parts in board it is hard to detach |
 
-[DESIGNS](https://github.com/Q-division-2020-2021-even/Repo-04/blob/main/README.md)
