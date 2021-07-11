@@ -57,7 +57,7 @@
 |Sl no.| Sub functions  |    Concept 1	|    Concept 2    |     Concept 3   |   Concept 4   | Is Unique? Select Yes or On|	  			
 |------|----------------|---------------|---------------|--------------|-------------|-------------|
 |1.| Sensing the ball |	IR sensors | Position sensor |	Photoelectric sensors |Inductive sensor| Yes|
-|2.| Control the angle | Stepper motor|	Hydraulic| BLDC Motor	|PMDC motor| Yes|
+|2.| Control the angle | Servo motor|	Hydraulic| BLDC Motor	|PMDC motor| Yes|
 |3.|Release the ball|	Push button| Switch|	Touch screen| Android app| Yes|
 |4.|Display high score and present score| Andriod app| LED strips| On game board | LED strips| No|
 |5.|Launcher Movement|	Android | Bluetooth | Ethernet | LAN | Yes|
