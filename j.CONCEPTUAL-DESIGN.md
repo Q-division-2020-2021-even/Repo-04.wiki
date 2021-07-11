@@ -47,7 +47,7 @@
 |10.|Provision to mute the game|![push button](https://5.imimg.com/data5/SM/KL/MY-2569338/two-way-push-button-station-500x500.jpg) Push button|	In App provision|![switch](https://cdn.shopclues.com/images/thumbnails/40349/640/1/95178002colorswitches500x50014600205831467291757.jpg)  Switch| ![touchscreen](https://www.uctronics.com/media/catalog/product/cache/5d1f08909b337dbf64263212361f58e9/u/6/u6103-1.jpg) Touch screen|
 |11.|Dispaly Instruction|![Android app](https://developer.android.com/codelabs/build-your-first-android-app/img/f2b19b9209cad4f4.png)Andriod app| Game box| On model| Vocal![](https://sc04.alicdn.com/kf/HTB1eozuV4TpK1RjSZFKq6y2wXXaY.jpg)|
 |12.|Sense the ball when hits basket |	Buzzer|![](https://www.lifewire.com/thmb/kpo0zrS86yIAVEK7u3W1iX8D2Bk=/2000x1333/filters:fill(auto,1)/LEDs2000x1333-59ef8fd7845b3400117cdcbc.jpg)	LED|	beep|	Vocal![](https://sc04.alicdn.com/kf/HTB1eozuV4TpK1RjSZFKq6y2wXXaY.jpg)|
-|13.|Launching ball|  Servo motor |	Hydraulic| Spring | Mechanical|
+|13.|Launching ball|  Dc motor |	Hydraulic| Spring | Mechanical|
 |14.|Type of ball |![](https://5.imimg.com/data5/IY/ST/MY-28899737/yellow-plastic-ball-500x500.jpg)Plastic Ball|![](https://image.shutterstock.com/image-photo/small-ping-pong-ball-on-260nw-461447959.jpg) Ping pong ball| Rubber ball![](https://5.imimg.com/data5/XE/GE/MY-2068032/rubber-hallow-ball-500x500.jpg)|
 |15.|Ball Collection |	Slope|	Ball collection Channel|
 
@@ -68,7 +68,7 @@
 |10.|Provision to mute the game| Switch| Push button|  In App provision|  Touch screen| Yes|
 |11.|Dispaly Instruction| Game box| On model| Android app| Vocal| Yes|
 |12.|Sense the ball when hits basket |	LED|	Beep| BUZZER|	Vocal| Yes|
-|13.|Launching ball|  Servo motor |	Hydraulic|	Spring | Mechanical| Yes|
+|13.|Launching ball|  Dc motor |	Hydraulic|	Spring | Mechanical| Yes|
 |14.|Type of ball |	Ping pong ball| Rubber ball| Plastic ball| Ping pong ball| No|
 |15.|Ball Collection |	Slope|	Slope| Ball collection Channel| Slope| No|
 ![](![121861413-6bb68e00-cd17-11eb-881d-b3b37a6cad72](https://user-images.githubusercontent.com/83573545/122743649-cc5c4280-d2a4-11eb-9e8a-b407d0ad5163.jpeg))
