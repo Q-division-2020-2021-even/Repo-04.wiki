@@ -67,7 +67,7 @@
 |9.|Informing Parents|	Email	| Message|  Auto OFF|  Normal Message	| Yes|
 |10.|Provision to mute the game| Switch| Push button|  In App provision|  Touch screen| Yes|
 |11.|Dispaly Instruction| Game box| On model| Android app| Vocal| Yes|
-|12.|Sense the ball when hits basket |	Buzzer|	Beep| LED|	Vocal| Yes|
+|12.|Sense the ball when hits basket |	LED|	Beep| BUZZER|	Vocal| Yes|
 |13.|Launching ball|  Servo motor |	Hydraulic|	Spring | Mechanical| Yes|
 |14.|Type of ball |	Ping pong ball| Rubber ball| Plastic ball| Ping pong ball| No|
 |15.|Ball Collection |	Slope|	Slope| Ball collection Channel| Slope| No|
