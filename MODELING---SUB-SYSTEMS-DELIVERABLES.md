@@ -1,5 +1,6 @@
 ![DC motor](https://user-images.githubusercontent.com/83573545/125252576-271e1280-e316-11eb-97b2-dc2445ca7a89.png)
 ![PIR sensor 2](https://user-images.githubusercontent.com/83573545/125252637-37ce8880-e316-11eb-87ff-945ee05158f7.png)
+![Flowchart (2) (1)](https://user-images.githubusercontent.com/83573545/125254858-7f561400-e318-11eb-992d-0849af6daefd.jpg)
 ![Screenshot (31)](https://user-images.githubusercontent.com/83573545/125254294-f63edd00-e317-11eb-83ba-1766ddeac765.png)
 ![Screenshot (20)](https://user-images.githubusercontent.com/83573545/125254303-f7700a00-e317-11eb-8848-8c20663907e5.png)
 ![Screenshot (21)](https://user-images.githubusercontent.com/83573545/125254308-f8a13700-e317-11eb-80aa-3ba173e467c6.png)
