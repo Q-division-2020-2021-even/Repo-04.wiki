@@ -64,6 +64,10 @@
 |18.| Upper side 1 | - | 6.5*0.5*10 inch | 1 |
 |19.| Sides | - |10*0.5*2.5 inch | 2 |
 |20.| Upper side 2 | - | 10*0.5*4.95 | 1 |
+|21.| Arduino UNO R3 | Semiconductor | Microcontroller | 1 |
+|22.| DC Motor | - | 12V,500rpm | 2 |
+|23.| Micro servo motor | - | 9g SG-90 (3-7V) | 1 |
+|24.| Battery | Lithium Polymer | 12V | 3 |
      
 ### BOM OF DISPLAY AND INDICATION 
 |Sl.no | Part name | Material with which the part is made up of | Description about the part | Quantity required |
