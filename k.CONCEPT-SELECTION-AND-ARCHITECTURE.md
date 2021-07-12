@@ -45,7 +45,7 @@
 || Detachable | -3 |As there are more parts in board it is hard to detach |
  
 ## DESIGN 1
-![121861413-6bb68e00-cd17-11eb-881d-b3b37a6cad72](https://user-images.githubusercontent.com/83573545/122743649-cc5c4280-d2a4-11eb-9e8a-b407d0ad5163.jpeg)
+![WhatsApp Image 2021-07-11 at 23 36 08](https://user-images.githubusercontent.com/83573545/125278212-12e70f00-e330-11eb-8458-bb60f4789068.jpeg)
 ![121861408-6a856100-cd17-11eb-8550-ea1db295dea3](https://user-images.githubusercontent.com/83573545/122745112-4b05af80-d2a6-11eb-939a-b1e52afa3b8a.jpeg)
 
 ## DESIGN 2
@@ -59,7 +59,7 @@
 ![121852143-ab2bad00-cd0c-11eb-83de-82f4e2b1bc52](https://user-images.githubusercontent.com/83573545/122745354-899b6a00-d2a6-11eb-9d8b-f4b19741deb0.jpeg)
 
 # SELECTED DESIGN
-![121861413-6bb68e00-cd17-11eb-881d-b3b37a6cad72](https://user-images.githubusercontent.com/83573545/122743649-cc5c4280-d2a4-11eb-9e8a-b407d0ad5163.jpeg)
+![WhatsApp Image 2021-07-11 at 23 36 08](https://user-images.githubusercontent.com/83573545/125278212-12e70f00-e330-11eb-8458-bb60f4789068.jpeg)
 ![121861408-6a856100-cd17-11eb-8550-ea1db295dea3](https://user-images.githubusercontent.com/83573545/122745112-4b05af80-d2a6-11eb-939a-b1e52afa3b8a.jpeg)
 
 
