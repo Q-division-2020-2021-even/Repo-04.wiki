@@ -6,6 +6,11 @@
 ## SERVO MOTOR
 ![Flowchart (2) (1)](https://user-images.githubusercontent.com/83573545/125254858-7f561400-e318-11eb-992d-0849af6daefd.jpg)
 ### SUB SYSTEM WISE 3D MODEL PARTS
+## BASKET
+![Screenshot (28)](https://user-images.githubusercontent.com/83573545/125254339-ff2fae80-e317-11eb-8eb9-e45cc52eb6d8.png)
+![Screenshot (29)](https://user-images.githubusercontent.com/83573545/125254346-ffc84500-e317-11eb-86ab-aabc594d9ae3.png)
+![Screenshot (30)](https://user-images.githubusercontent.com/83573545/125254349-0060db80-e318-11eb-868c-5bbea73f89d2.png)
+## GAMEBOX
 ![Screenshot (43)](https://user-images.githubusercontent.com/83573545/125255895-85002980-e319-11eb-9d3b-b5a81a4f084d.png)
 ![Screenshot (31)](https://user-images.githubusercontent.com/83573545/125254294-f63edd00-e317-11eb-83ba-1766ddeac765.png)
 ![Screenshot (20)](https://user-images.githubusercontent.com/83573545/125254303-f7700a00-e317-11eb-8848-8c20663907e5.png)
@@ -14,9 +19,7 @@
 ![Screenshot (23)](https://user-images.githubusercontent.com/83573545/125254321-fb039100-e317-11eb-9382-35f3f624fe06.png)
 ![Screenshot (24)](https://user-images.githubusercontent.com/83573545/125254325-fb9c2780-e317-11eb-819e-2af75dc6bd70.png)
 ![Screenshot (27)](https://user-images.githubusercontent.com/83573545/125254331-fd65eb00-e317-11eb-8f63-57f3ebca31b7.png)
-![Screenshot (28)](https://user-images.githubusercontent.com/83573545/125254339-ff2fae80-e317-11eb-8eb9-e45cc52eb6d8.png)
-![Screenshot (29)](https://user-images.githubusercontent.com/83573545/125254346-ffc84500-e317-11eb-86ab-aabc594d9ae3.png)
-![Screenshot (30)](https://user-images.githubusercontent.com/83573545/125254349-0060db80-e318-11eb-868c-5bbea73f89d2.png)
+
 ![Screenshot (36)](https://user-images.githubusercontent.com/83573545/125255678-4d917d00-e319-11eb-92f0-b0458d46aaa0.png)
 ![Screenshot (37)](https://user-images.githubusercontent.com/83573545/125255691-508c6d80-e319-11eb-934d-9b2972ca38c7.png)
 ![Screenshot (33)](https://user-images.githubusercontent.com/83573545/125255699-52eec780-e319-11eb-93dd-1286de2b14b8.png)
