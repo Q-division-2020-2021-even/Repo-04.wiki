@@ -27,5 +27,6 @@
 ![Screenshot (40)](https://user-images.githubusercontent.com/83573545/125258895-67808f00-e31c-11eb-8978-8fd2946f958f.png)
 
 ## SUB SYSTEM WISE BOM
-### BOM OF INDICATION AND DISPLAY 
-
+### BOM OF BALL MOMENT AND LAUNCHER MOMENT 
+|Sl.no | Part name | Material with which the part is made up of | Description about the part | Quantity required |
+|------|-----------|--------------------------------------------|----------------------------|-------------------|
