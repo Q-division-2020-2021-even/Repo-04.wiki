@@ -1,3 +1,5 @@
+### 3-D MODEL
+![Screenshot (45)](https://user-images.githubusercontent.com/83573545/125256359-ffc94480-e319-11eb-986e-b33206d0caaf.png)
 ## BILLING OF MATERIALS
 |Sl.no | Part name | Material with which the part is made up of | Description about the part | Quantity required |
 |------|-----------|--------------------------------------------|----------------------------|-------------------|
