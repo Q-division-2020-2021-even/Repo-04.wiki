@@ -65,7 +65,7 @@
 |19.| Sides | abs sheet |10*0.5*2.5 inch | 2 |
 |20.| Upper side 2 | abs sheet | 10*0.5*4.95 | 1 |
 |21.| Arduino UNO R3 | Semiconductor | Microcontroller | 1 |
-|22.| DC Motor | - | 12V,500rpm | 2 |
+|22.| DC Motor | - | 12V,360rpm | 2 |
 |23.| Micro servo motor | - | 9g SG-90 (3-7V) | 1 |
 |24.| Battery | Lithium Polymer | 12V | 3 |
      
