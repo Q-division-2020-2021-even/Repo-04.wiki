@@ -9,14 +9,14 @@
 |7    |Buzzer         |12V, 20mA  |1       |20 mA         |
 
 
-## Total Rating
+#  Total Rating
 |Voltage rating|Current rating|
 |--------------|--------------|
 |12V           |620mA         |
 |5V            |1110mA        |
 
 
-## Total Rating using factor of safety
+# Total Rating using factor of safety
 
 ###  FOS = 1.2
 
@@ -42,4 +42,4 @@
 ###                    = 4152mAh
 
 ## Battery capacity req for 5-12V is equal to 4.15 Ah
-## therefore we require a battery of 4152 mAh( 4.15Ah), 12V baterry to run bot for 2hrs continously.
+## Therefore we require a battery of 4152 mAh( 4.15Ah), 12V baterry to run bot for 2hrs continously.
