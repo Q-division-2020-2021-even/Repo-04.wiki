@@ -1,1 +1,34 @@
-M
+## BILLING OF MATERIALS
+|Sl.no | Part name | Material with which the part is made up of | Description about the part | Quantity required |
+|------|-----------|--------------------------------------------|----------------------------|-------------------|
+|1.| Arduino UNO R3 | Semiconductor | Microcontroller | 1 |
+|2.| DC Motor | - | 12V,500rpm | 2 |
+|3.| Micro servo motor | - | 9g SG-90 (3-7V) | 1 |
+|4.| Battery | Lithium Polymer | 12V | 3 |
+|5.| Push button | Plastic | Used to mute the game and launch the ball | 2|
+|6.| Resistor | Ceramic | 1-10 K ohm | 5|
+|7.| LED | GaAs |Blue LED 5mm | 2 |
+|8.| LCD Display | - | LCD 16*2 | 1 |
+|9.| Buzzer | -| 24V DB-E38 | 1|
+|10.| Bolt | Iron | 0.2*0.5 inch | 14 |
+|11.| Nut | Iron | Dia = 0.5 | 14 |
+|12.| L clamp | Aluminium | 0.9 dia | 5 |
+|13.| Base | wood | 26.8*0.5*10 inch | 1|
+|14.| Basket | Generic | Height= 2.6 inch, diameter= 2.4 and 2.0 inch | 1|
+|15.| Basket rod | Aluminium | Height= 10 inch | 1|
+|16.| Basket Board | Aluminium | 3*0.2*2.6 inch | 1|
+|17.| Ping Pong Ball | Plastic | Dia = 1.5 | 1 |
+|18.| Launcher part 1 |  -| 3*0.1*2.8inch | 1|
+|19.| Launcher part 2 | - | 3*0.1*4 inch | 1 |
+|20.| Launcher part 3 | - | 0.8*0.1*2.8 inch | 1 |
+|21.| Launcher part 4 | -| 6*0.1*2.8 inch  | 1 |
+|22.|Launcher part 5 | - | 4*0.1*2.8 inch  | 1|
+|23.| Launcher pipe | -| dia = 2.2 inch | 1 |
+|24.| Wheel | Aluminium | dia = 1.5inch , Width = 0.25 inch | 2 |
+|25.| Inclined plane side |-| 26*0.5*2 inch  |2 |
+|26.| Back side 1 | - | 10*0.5*1.5 inch | 1 |
+|27.| Upper side 1 | - | 6.5*0.5*10 inch | 1 |
+|28.| Sides | - |10*0.5*2.5 inch | 2 |
+|29.| Upper side 2 | - | 10*0.5*4.95 | 1 |
+     
+
