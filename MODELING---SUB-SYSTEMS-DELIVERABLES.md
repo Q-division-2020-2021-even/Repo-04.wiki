@@ -1,6 +1,4 @@
 # SUB SYSTEM WISE FLOW CHART
-## STOPWATCH
-![lcd flowchart](https://user-images.githubusercontent.com/83573545/125277290-dff04b80-e32e-11eb-8c2b-2092c7a670b8.jpg)
 ## DC MOTOR
 ![DC motor](https://user-images.githubusercontent.com/83573545/125252576-271e1280-e316-11eb-97b2-dc2445ca7a89.png)
 ## SENSING
