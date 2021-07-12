@@ -1,6 +1,10 @@
 ### 3-D MODEL
 ![Screenshot (45)](https://user-images.githubusercontent.com/83573545/125256359-ffc94480-e319-11eb-986e-b33206d0caaf.png)
-## BILLING OF MATERIALS
+### FLOWCHART
+
+![Flowchart (2) (3)](https://user-images.githubusercontent.com/83573545/125256764-60588180-e31a-11eb-9581-b0fc855b8bb6.jpg)
+
+### BILLING OF MATERIALS
 |Sl.no | Part name | Material with which the part is made up of | Description about the part | Quantity required |
 |------|-----------|--------------------------------------------|----------------------------|-------------------|
 |1.| Arduino UNO R3 | Semiconductor | Microcontroller | 1 |
