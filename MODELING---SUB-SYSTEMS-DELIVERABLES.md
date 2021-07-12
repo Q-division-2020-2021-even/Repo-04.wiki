@@ -34,6 +34,10 @@
 
 ## ELECTRIC COMPONENTS
 ![Screenshot (41)](https://user-images.githubusercontent.com/83573545/125258885-651e3500-e31c-11eb-803d-79a047be13fd.png)
+![Screenshot (32)](https://user-images.githubusercontent.com/83573545/125262019-70269480-e31f-11eb-9857-dfd4bceed62e.png)
+![Screenshot (48)](https://user-images.githubusercontent.com/83573545/125262414-c5fb3c80-e31f-11eb-8a13-8d7cc36cdb8e.png)
+![Screenshot (49)](https://user-images.githubusercontent.com/83573545/125262422-c7c50000-e31f-11eb-8983-8cdf90053366.png)
+
 
 
 ## SUB SYSTEM WISE BOM
