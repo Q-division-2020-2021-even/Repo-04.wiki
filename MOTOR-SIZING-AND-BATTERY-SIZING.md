@@ -14,3 +14,32 @@
 |--------------|--------------|
 |12V           |620mA         |
 |5V            |1110mA        |
+
+
+## Total Rating using factor of safety
+
+###  FOS = 1.2
+
+|Voltage rating|current rating|
+|--------------|--------------|
+|12V           | 744mA        |
+|5V            |1332mA        |
+
+ 
+###  Total current drawn = 2076mA
+###  For time = 2hrs
+###  For 5V:
+### Battery required = current drawn* time
+###                  = 1332*2
+###                  = 2664mAh
+ 
+###  For 12V:
+### Battery required = current drawn* time
+###                  = 744*2
+###                  = 1488mAh
+
+###  Total battery req = 2664 + 1488
+###                    = 4152mAh
+
+## Battery capacity req for 5-12V is equal to 4.15 Ah
+## therefore we require a battery of 4152 mAh( 4.15Ah), 12V baterry to run bot for 2hrs continously.
