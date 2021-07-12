@@ -26,4 +26,6 @@
 ![Screenshot (41)](https://user-images.githubusercontent.com/83573545/125258885-651e3500-e31c-11eb-803d-79a047be13fd.png)
 ![Screenshot (40)](https://user-images.githubusercontent.com/83573545/125258895-67808f00-e31c-11eb-8978-8fd2946f958f.png)
 
+## SUB SYSTEM WISE BOM
+### BOM OF INDICATION AND DISPLAY 
 
