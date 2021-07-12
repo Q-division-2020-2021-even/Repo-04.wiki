@@ -18,7 +18,7 @@
 |Sl.no | Part name | Material with which the part is made up of | Description about the part | Quantity required |
 |------|-----------|--------------------------------------------|----------------------------|-------------------|
 |1.| Arduino UNO R3 | Semiconductor | Microcontroller | 1 |
-|2.| DC Motor | - | 12V,500rpm | 2 |
+|2.| DC Motor | - | 12V,360rpm | 2 |
 |3.| Micro servo motor | - | 9g SG-90 (3-7V) | 1 |
 |4.| Battery | Lithium Polymer | 12V | 3 |
 |5.| Push button | Plastic | Used to mute the game and launch the ball | 2|
