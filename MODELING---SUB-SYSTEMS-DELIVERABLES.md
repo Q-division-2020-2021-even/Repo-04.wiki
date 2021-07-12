@@ -41,7 +41,7 @@
 
 
 ## SUB SYSTEM WISE BOM
-### BOM OF BALL MOMENT AND LAUNCHER MOMENT 
+### BOM OF BALL MOMENT AND LAUNCHER MOVMENT 
 |Sl.no | Part name | Material with which the part is made up of | Description about the part | Quantity required |
 |------|-----------|--------------------------------------------|----------------------------|-------------------|
 |1.| Bolt | Iron | 0.2*0.5 inch | 14 |
