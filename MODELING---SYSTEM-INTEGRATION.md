@@ -4,6 +4,13 @@
 
 ![Flowchart (2) (3)](https://user-images.githubusercontent.com/83573545/125256764-60588180-e31a-11eb-9581-b0fc855b8bb6.jpg)
 
+### CIRCUIT
+
+![Screenshot (46)](https://user-images.githubusercontent.com/83573545/125257310-ed033f80-e31a-11eb-80b8-c85e78c4b062.png)
+![AISHWARYA TINKER](https://user-images.githubusercontent.com/83573545/125257368-f8ef0180-e31a-11eb-93f0-c6484ab5e14b.jPG)
+
+
+
 ### BILLING OF MATERIALS
 |Sl.no | Part name | Material with which the part is made up of | Description about the part | Quantity required |
 |------|-----------|--------------------------------------------|----------------------------|-------------------|
