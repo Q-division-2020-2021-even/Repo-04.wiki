@@ -2,7 +2,8 @@
 ![Screenshot (45)](https://user-images.githubusercontent.com/83573545/125256359-ffc94480-e319-11eb-986e-b33206d0caaf.png)
 ### FLOWCHART
 
-![Flowchart (2) (3)](https://user-images.githubusercontent.com/83573545/125256764-60588180-e31a-11eb-9581-b0fc855b8bb6.jpg)
+![flowchart finak](https://user-images.githubusercontent.com/83573545/125277371-f7c7cf80-e32e-11eb-9579-75185a0f54f5.jpg)
+
 
 ### CIRCUIT
 
