@@ -1,4 +1,5 @@
-|Sl no|Components     |Capacity   |Quantity|Total Capacity|
+## MOTOR SIZING
+|Sl no| Components     |Capacity   | Quantity| Total Capacity|
 |-----|---------------|-----------|--------|--------------|
 |1    |Arduino UNO    |5V,100mA   |1       |100 mA        |
 |2    |DC Motor       |12V,300mA  |2       |600 mA        |
