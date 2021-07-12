@@ -47,23 +47,23 @@
 |1.| Bolt | Iron | 0.2*0.5 inch | 14 |
 |2.| Nut | Iron | Dia = 0.5 | 14 |
 |3.| L clamp | Aluminium | 0.9 dia | 5 |
-|4.| Base | wood | 26.8*0.5*10 inch | 1|
+|4.| Base |Engineer wood | 26.8*0.5*10 inch | 1|
 |5.| Basket | Generic | Height= 2.6 inch, diameter= 2.4 and 2.0 inch | 1|
 |6.| Basket rod | Aluminium | Height= 10 inch | 1|
 |7.| Basket Board | Aluminium | 3*0.2*2.6 inch | 1|
 |8.| Ping Pong Ball | Plastic | Dia = 1.5 | 1 |
-|9.| Launcher part 1 |  -| 3*0.1*2.8inch | 1|
-|10.| Launcher part 2 | - | 3*0.1*4 inch | 1 |
-|11.| Launcher part 3 | - | 0.8*0.1*2.8 inch | 1 |
-|12.| Launcher part 4 | -| 6*0.1*2.8 inch  | 1 |
-|13.|Launcher part 5 | - | 4*0.1*2.8 inch  | 1|
-|14.| Launcher pipe | -| dia = 2.2 inch | 1 |
+|9.| Launcher part 1 | Engineer wood| 3*0.1*2.8inch | 1|
+|10.| Launcher part 2 | Engineer wood | 3*0.1*4 inch | 1 |
+|11.| Launcher part 3 | Engineer wood | 0.8*0.1*2.8 inch | 1 |
+|12.| Launcher part 4 | Engineer wood | 6*0.1*2.8 inch  | 1 |
+|13.|Launcher part 5 | Engineer wood | 4*0.1*2.8 inch  | 1|
+|14.| Launcher pipe | Plastic| dia = 2.2 inch | 1 |
 |15.| Wheel | Aluminium | dia = 1.5inch , Width = 0.25 inch | 2 |
-|16.| Inclined plane side |-| 26*0.5*2 inch  |2 |
-|17.| Back side 1 | - | 10*0.5*1.5 inch | 1 |
-|18.| Upper side 1 | - | 6.5*0.5*10 inch | 1 |
-|19.| Sides | - |10*0.5*2.5 inch | 2 |
-|20.| Upper side 2 | - | 10*0.5*4.95 | 1 |
+|16.| Inclined plane side |abs sheet| 26*0.5*2 inch  |2 |
+|17.| Back side 1 | abs sheet | 10*0.5*1.5 inch | 1 |
+|18.| Upper side 1 | abs sheet | 6.5*0.5*10 inch | 1 |
+|19.| Sides | abs sheet |10*0.5*2.5 inch | 2 |
+|20.| Upper side 2 | abs sheet | 10*0.5*4.95 | 1 |
 |21.| Arduino UNO R3 | Semiconductor | Microcontroller | 1 |
 |22.| DC Motor | - | 12V,500rpm | 2 |
 |23.| Micro servo motor | - | 9g SG-90 (3-7V) | 1 |
