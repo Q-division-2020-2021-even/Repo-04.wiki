@@ -1,5 +1,28 @@
 ## MOTOR SIZING 
- 
+### DC motor
+| Sl.no| Mass | Radius |
+|------|------|--------|
+|1.| 0.oo5*2 kg | 19.125 cm |
+
+Total mass on the DC motor = 0.01 kg
+Torque = Mass * Radius
+       = 0.01 kg * 19.125 cm
+       = 0.1925 kg-cm
+
+For the above torque the rated RPM at 12V would be , 500rpm
+
+### Servo motor
+| Sl.no| Mass | Radius |
+|------|------|--------|
+|1.| 2.763 |1.1 |
+
+Total mass on the Servo motor = 2.763
+Torque = Mass * Radius 
+       = 2.763* 1.1
+       = 3.0393 kg-cm
+
+For the above torque the rated RPM at 12V would be , 60rpm
+
 
 
 ## BATTERY SIZING
