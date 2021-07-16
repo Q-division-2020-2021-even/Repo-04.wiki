@@ -1,3 +1,7 @@
+## MOTOR SIZING 
+ 
+
+
 ## BATTERY SIZING
 |Sl no| Components     |Capacity   | Quantity| Total Capacity|
 |-----|---------------|-----------|--------|--------------|
