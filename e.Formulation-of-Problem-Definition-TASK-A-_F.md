@@ -149,8 +149,8 @@
 #  Task(F)
 ## Problem statement
 Construct Basketball launching game bot with arcade or Table game(casino) theme which is lightweight, Portable, Detachable. The game should be unbreakable and waterproof.
-Some of the constraints for building the Machine are it should not exceed the size of 2.083 x 1.66 x 1.66 feet. The minimum size and weight of the ball is 2 inches and 50gms respectively. The Budget to build the game bot should be less than 3500/-. The distance between the basket and the launcher should be around 25cms.
-It should be taken care that the game is not addictive and a message/mail is sent to parents if used more than 2 hours a day. The game should be wireless controlled and the basket/launcher should move when the player reaches subsequent levels. It should be taken care that the ball is not lost. The game should be able to display the highest score winner and the level of the present player.
+Some of the constraints for building the Machine are it should not exceed the size of 2.083 x 1.66 x 1.66 feet. The minimum size and weight of the ball is 2 inches and 50gms respectively. The Budget to build the game bot should be less than 3500/-. The distance between the basket and the launcher should be around 30cms.
+It should be taken care that the game is not addictive. The game should be wireless controlled and the launcher should move. It should be taken care that the ball is not lost. The game should be able to display the highest score winner and the level of the present player.
 
 
 
