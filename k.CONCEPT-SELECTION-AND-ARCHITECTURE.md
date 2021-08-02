@@ -46,7 +46,6 @@
  
 ## DESIGN 1
 ![WhatsApp Image 2021-07-11 at 23 36 08](https://user-images.githubusercontent.com/83573545/125278212-12e70f00-e330-11eb-8458-bb60f4789068.jpeg)
-![121861408-6a856100-cd17-11eb-8550-ea1db295dea3](https://user-images.githubusercontent.com/83573545/122745112-4b05af80-d2a6-11eb-939a-b1e52afa3b8a.jpeg)
 
 ## DESIGN 2
 ![121847623-7caad380-cd06-11eb-89ea-35084673d135](https://user-images.githubusercontent.com/83573545/122745243-6cff3200-d2a6-11eb-91d6-753ef88ce18b.jpeg)
