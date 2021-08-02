@@ -9,7 +9,7 @@
 
 ![Screenshot (46)](https://user-images.githubusercontent.com/83573545/125257310-ed033f80-e31a-11eb-80b8-c85e78c4b062.png)
 ![AISHWARYA TINKER](https://user-images.githubusercontent.com/83573545/125257368-f8ef0180-e31a-11eb-93f0-c6484ab5e14b.jPG)
-![Screenshot (47)](https://user-images.githubusercontent.com/83573545/125260620-24bfb680-e31e-11eb-9086-3ad58b45ff62.png)
+
 
 
 
