@@ -55,7 +55,7 @@
 |1.| Sensing the ball |	PIR sensors | Position sensor |	Photoelectric sensors |Inductive sensor| Yes|
 |2.| Control the angle | Servo motor|	Hydraulic| BLDC Motor	|PMDC motor| Yes|
 |3.|Release the ball|	Push button| Switch|	Touch screen| Android app| Yes|
-|4.|Display high score and present score| Andriod app| LED strips| On game board | LED strips| No|
+|4.|Display high score and present score| LCD SCREEN| LED strips| Android| LED strips| No|
 |5.|Launcher Movement|	Android | Bluetooth | Ethernet | LAN | Yes|
 |6.|Power Indication |	Led |	Beep| Indication on APP | Vocal	| Yes|
 |7.|Display time |NO display |Time |Stopwatch | Timer| Yes |
