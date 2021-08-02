@@ -40,15 +40,14 @@
 |4.|Display high score and present score| Andriod app|	 On Game board |![](https://www.lifewire.com/thmb/kpo0zrS86yIAVEK7u3W1iX8D2Bk=/2000x1333/filters:fill(auto,1)/LEDs2000x1333-59ef8fd7845b3400117cdcbc.jpg) LED strips|
 |5.|Launcher Movement|	Android![Android app](https://developer.android.com/codelabs/build-your-first-android-app/img/f2b19b9209cad4f4.png) | Bluetooth![](https://5.imimg.com/data5/AK/TP/MY-9380557/bluetooth-module-hc-05-500x500.jpg) |![](https://images-na.ssl-images-amazon.com/images/I/6189GBm8R6L._SL1500_.jpg) Ethernet | LAN |
 |6.|Power Indication |	![](https://www.lifewire.com/thmb/kpo0zrS86yIAVEK7u3W1iX8D2Bk=/2000x1333/filters:fill(auto,1)/LEDs2000x1333-59ef8fd7845b3400117cdcbc.jpg)Led |	Beep|	Vocal![](https://sc04.alicdn.com/kf/HTB1eozuV4TpK1RjSZFKq6y2wXXaY.jpg) |	![Android app](https://developer.android.com/codelabs/build-your-first-android-app/img/f2b19b9209cad4f4.png)Indication on APP|
-|7.|Display time |	Timer |	Stopwatch |	No displaying|
-|8.|Power Supply |![](https://5.imimg.com/data5/LO/EU/FG/SELLER-8716310/lipo-battery-500x500.jpg)	Battery|![](https://amritsarstore.com/wp-content/uploads/2021/02/Eveready-Blue-915-AA-Cell.jpg)  Cell | ![](https://image.made-in-china.com/43f34j00jSNTwcsFcCkI/2-Round-Pin-Adapter.jpg)Wired charger | ![](https://5.imimg.com/data5/GLADMIN/Default/2021/1/PE/XU/ML/84199/usb-charger-500x500.jpeg)USB port|					
-|9.|Informing Parents|	Email	| Message|  Auto OFF|  Normal Message	|
-|10.|Provision to mute the game|![push button](https://5.imimg.com/data5/SM/KL/MY-2569338/two-way-push-button-station-500x500.jpg) Push button|	In App provision|![switch](https://cdn.shopclues.com/images/thumbnails/40349/640/1/95178002colorswitches500x50014600205831467291757.jpg)  Switch| ![touchscreen](https://www.uctronics.com/media/catalog/product/cache/5d1f08909b337dbf64263212361f58e9/u/6/u6103-1.jpg) Touch screen|
-|11.|Dispaly Instruction|![Android app](https://developer.android.com/codelabs/build-your-first-android-app/img/f2b19b9209cad4f4.png)Andriod app| Game box| On model| Vocal![](https://sc04.alicdn.com/kf/HTB1eozuV4TpK1RjSZFKq6y2wXXaY.jpg)|
-|12.|Sense the ball when hits basket |	Buzzer|![](https://www.lifewire.com/thmb/kpo0zrS86yIAVEK7u3W1iX8D2Bk=/2000x1333/filters:fill(auto,1)/LEDs2000x1333-59ef8fd7845b3400117cdcbc.jpg)	LED|	beep|	Vocal![](https://sc04.alicdn.com/kf/HTB1eozuV4TpK1RjSZFKq6y2wXXaY.jpg)|
-|13.|Launching ball|  Dc motor |	Hydraulic| Spring | Mechanical|
-|14.|Type of ball |![](https://5.imimg.com/data5/IY/ST/MY-28899737/yellow-plastic-ball-500x500.jpg)Plastic Ball|![](https://image.shutterstock.com/image-photo/small-ping-pong-ball-on-260nw-461447959.jpg) Ping pong ball| Rubber ball![](https://5.imimg.com/data5/XE/GE/MY-2068032/rubber-hallow-ball-500x500.jpg)|
-|15.|Ball Collection |	Slope|	Ball collection Channel|
+|7.|Power Supply |![](https://5.imimg.com/data5/LO/EU/FG/SELLER-8716310/lipo-battery-500x500.jpg)	Battery|![](https://amritsarstore.com/wp-content/uploads/2021/02/Eveready-Blue-915-AA-Cell.jpg)  Cell | ![](https://image.made-in-china.com/43f34j00jSNTwcsFcCkI/2-Round-Pin-Adapter.jpg)Wired charger | ![](https://5.imimg.com/data5/GLADMIN/Default/2021/1/PE/XU/ML/84199/usb-charger-500x500.jpeg)USB port|					
+|8.|Informing Parents|	Email	| Message|  Auto OFF|  Normal Message	|
+|9.|Provision to mute the game|![push button](https://5.imimg.com/data5/SM/KL/MY-2569338/two-way-push-button-station-500x500.jpg) Push button|	In App provision|![switch](https://cdn.shopclues.com/images/thumbnails/40349/640/1/95178002colorswitches500x50014600205831467291757.jpg)  Switch| ![touchscreen](https://www.uctronics.com/media/catalog/product/cache/5d1f08909b337dbf64263212361f58e9/u/6/u6103-1.jpg) Touch screen|
+|10.|Dispaly Instruction|![Android app](https://developer.android.com/codelabs/build-your-first-android-app/img/f2b19b9209cad4f4.png)Andriod app| Game box| On model| Vocal![](https://sc04.alicdn.com/kf/HTB1eozuV4TpK1RjSZFKq6y2wXXaY.jpg)|
+|11.|Sense the ball when hits basket |	Buzzer|![](https://www.lifewire.com/thmb/kpo0zrS86yIAVEK7u3W1iX8D2Bk=/2000x1333/filters:fill(auto,1)/LEDs2000x1333-59ef8fd7845b3400117cdcbc.jpg)	LED|	beep|	Vocal![](https://sc04.alicdn.com/kf/HTB1eozuV4TpK1RjSZFKq6y2wXXaY.jpg)|
+|12.|Launching ball|  Dc motor |	Hydraulic| Spring | Mechanical|
+|13.|Type of ball |![](https://5.imimg.com/data5/IY/ST/MY-28899737/yellow-plastic-ball-500x500.jpg)Plastic Ball|![](https://image.shutterstock.com/image-photo/small-ping-pong-ball-on-260nw-461447959.jpg) Ping pong ball| Rubber ball![](https://5.imimg.com/data5/XE/GE/MY-2068032/rubber-hallow-ball-500x500.jpg)|
+|14.|Ball Collection |	Slope|	Ball collection Channel|
 
 
 
