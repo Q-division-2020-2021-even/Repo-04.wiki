@@ -24,7 +24,7 @@
 |--------------|--------|------------------|-------|
 |Sensing the ball| Display instructions| Launching ball| Provision to mute game.|
 |Type of ball| Display High score| Launcher movement| Power Supply|
-|Ball collection| Display Time|Control the angle| Informing Parents|
+|Ball collection| |Control the angle| Informing Parents|
 |Release the ball||| Power Indication|
 |sense when ball hits basket||| |
 
