@@ -6,9 +6,6 @@
 
 
 ### CIRCUIT
-
-![Screenshot (46)](https://user-images.githubusercontent.com/83573545/125257310-ed033f80-e31a-11eb-80b8-c85e78c4b062.png)
-![AISHWARYA TINKER](https://user-images.githubusercontent.com/83573545/125257368-f8ef0180-e31a-11eb-93f0-c6484ab5e14b.jPG)
 ![WhatsApp Image 2021-08-02 at 12 45 40](https://user-images.githubusercontent.com/83575606/127820004-8476086d-5e0f-432c-9bde-050be5ef0828.jpeg)
 ![WhatsApp Image 2021-08-02 at 12 45 52](https://user-images.githubusercontent.com/83575606/127820013-cb3a1a66-fce3-4d48-b1dd-0a88d77da6c0.jpeg)
 
@@ -21,7 +18,7 @@
 |2.| DC Motor | - | 12V,360rpm | 2 |
 |3.| Micro servo motor | - | 9g SG-90 (3-7V) | 1 |
 |4.| Battery | Lithium Polymer | 12V | 3 |
-|5.| Push button | Plastic | Used to mute the game and launch the ball | 2|
+|5.| Push button | Plastic | Used to control the angle and launch the ball | 4|
 |6.| Resistor | Ceramic | 1-10 K ohm | 5|
 |7.| LED | GaAs |Blue LED 5mm | 2 |
 |8.| LCD Display | - | LCD 16*2 | 1 |
