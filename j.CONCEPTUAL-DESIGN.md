@@ -52,20 +52,19 @@
 ### Activity 4: WHICH MEANS HAVE YOU USED IN THE CHART
 |Sl no.| Sub functions  |    Concept 1	|    Concept 2    |     Concept 3   |   Concept 4   | Is Unique? Select Yes or On|	  			
 |------|----------------|---------------|---------------|--------------|-------------|-------------|
-|1.| Sensing the ball |	IR sensors | Position sensor |	Photoelectric sensors |Inductive sensor| Yes|
+|1.| Sensing the ball |	PIR sensors | Position sensor |	Photoelectric sensors |Inductive sensor| Yes|
 |2.| Control the angle | Servo motor|	Hydraulic| BLDC Motor	|PMDC motor| Yes|
 |3.|Release the ball|	Push button| Switch|	Touch screen| Android app| Yes|
 |4.|Display high score and present score| Andriod app| LED strips| On game board | LED strips| No|
 |5.|Launcher Movement|	Android | Bluetooth | Ethernet | LAN | Yes|
 |6.|Power Indication |	Led |	Beep| Indication on APP | Vocal	| Yes|
-|7.|Display time |Stopwatch |Time |No displaying| Timer| No|
-|8.|Power Supply |	Battery|  Cell | Wired charger | USB port| Yes|					
+|7.|Display time |NO display |Time |Stopwatch | Timer| Yes |
+|8.|Power Supply |Battery|  Cell | Wired charger | USB port| Yes|					
 |9.|Informing Parents|	Email	| Message|  Auto OFF|  Normal Message	| Yes|
-|10.|Provision to mute the game| Switch| Push button|  In App provision|  Touch screen| Yes|
-|11.|Dispaly Instruction| Game box| On model| Android app| Vocal| Yes|
-|12.|Sense the ball when hits basket |	LED|	Beep| BUZZER|	Vocal| Yes|
-|13.|Launching ball|  Dc motor |	Hydraulic|	Spring | Mechanical| Yes|
-|14.|Type of ball |	Ping pong ball| Rubber ball| Plastic ball| Ping pong ball| No|
-|15.|Ball Collection |	Slope|	Slope| Ball collection Channel| Slope| No|
+|10.|Dispaly Instruction| Game box| On model| Android app| Vocal| Yes|
+|11.|Indication when the ball when hits basket |LED|	Beep| BUZZER|	Vocal| Yes|
+|12.|Launching ball|  Dc motor |	Hydraulic|	Spring | Mechanical| Yes|
+|13.|Type of ball |	Ping pong ball| Rubber ball| Plastic ball| Ping pong ball| No|
+|14.|Ball Collection |	Slope|	Slope| Ball collection Channel| Slope| No|
 ![](![121861413-6bb68e00-cd17-11eb-881d-b3b37a6cad72](https://user-images.githubusercontent.com/83573545/122743649-cc5c4280-d2a4-11eb-9e8a-b407d0ad5163.jpeg))
 
