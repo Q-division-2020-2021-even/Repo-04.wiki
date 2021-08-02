@@ -11,10 +11,9 @@
 |8||Power Supply.|	
 |9||sense when ball hits basket.|	
 |10||Type of ball.|	
-|11||Provision to mute game.|	
-|12||Ball Collection.|	
-|13||Control the angle.|	
-|14||Release the ball.|	
+|11||Ball Collection.|	
+|12||Control the angle.|	
+|13||Release the ball.|	
 
 
 
@@ -22,11 +21,10 @@
   ## Basket ball Arena	
 |Ball movement |DISPLAY |Launcher movement |Indication |
 |--------------|--------|------------------|-------|
-|Sensing the ball| Display instructions| Launching ball| Provision to mute game.|
+|Sensing the ball| Display instructions| Launching ball| Power Indication|
 |Type of ball| Display High score| Launcher movement| Power Supply|
 |Ball collection| |Control the angle| Informing Parents|
-|Release the ball||| Power Indication|
-|sense when ball hits basket||| |
+|Release the ball||| sense when ball hits basket|
 
 ![](![WhatsApp Image 2021-06-16 at 18 07 08](https://user-images.githubusercontent.com/83573545/122221216-b3cbe100-cece-11eb-90b1-f3965d0705e9.jpeg))
 
