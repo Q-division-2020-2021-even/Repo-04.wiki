@@ -11,11 +11,10 @@
 |8||Power Supply.|	
 |9||sense when ball hits basket.|	
 |10||Type of ball.|	
-|11||Display Time.|	
+|11||Provision to mute game.|	
 |12||Ball Collection.|	
 |13||Control the angle.|	
 |14||Release the ball.|	
-|15||Provision to mute game.|
 
 
 
